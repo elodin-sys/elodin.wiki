@@ -4,7 +4,7 @@ Everything we do depends on our [Rust bindings to XLA](../libs/noxla). We are us
 
 We package this library and all the relevant header files into a tarball. The tarball gets downloaded by the [noxla Rust build script](../libs/noxla/build.rs) which also builds a [vendored](../libs/noxla/vendor/jaxlib) version of [jaxlib](https://github.com/jax-ml/jax/tree/main/jaxlib).
 
-It's nearly impossible to figure out [how to build the XLA extension](/elodin-sys/xla) at the moment. We forked the [Elixir version](https://github.com/elixir-nx/xla) and adapted its build process but the whole thing is way too complicated. Both XLA and JAX use Bazel. We should build a combined of XLA / jaxlib static library and link against that instead. 
+It's nearly impossible to figure out [how to build the XLA extension](/elodin-sys/xla) at the moment. We forked the [Elixir version](https://github.com/elixir-nx/xla) and adapted its build process but the whole thing is way too complicated. Both XLA and JAX use Bazel. We should use Bazel to build a combined XLA / jaxlib static library and link against that instead. 
 
 ## Upgrading
 
