@@ -10,5 +10,5 @@ It's nearly impossible to figure out [how to build the XLA extension](/elodin-sy
 
 We need to simplify our build of the XLA extension library and make sure it builds jaxlib as well. 
 
-We also need to update the [C++ code embedded in Rust](../libs/noxla/src/buffer.rs#L55) since the [PJRT API](https://openxla.org/xla/pjrt/cpp_api_overview) and other APIs have changed. 
+We also need to update the [C++ code embedded in Rust](../libs/noxla/src/buffer.rs#L55) since the XLA / JAX code we are using is quite old and the [PJRT](https://openxla.org/xla/pjrt/cpp_api_overview) and other APIs have changed.
 
