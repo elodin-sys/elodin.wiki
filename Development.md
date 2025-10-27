@@ -1,1 +1,0 @@
-* [[Upgrading to the latest XLA / JAX|Upgrading_XLA_JAX]]
